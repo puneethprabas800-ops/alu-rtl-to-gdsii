@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+LIB=$HOME/.volare_ol/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+cd $HOME/OpenLaneUser/designs/alu_gds
+mkdir -p yosys_out
+yosys -l yosys_out/synth.log -p "
+read_verilog src/alu_top.v src/alu.v
+synth -top alu_top -flatten
+dfflibmap -liberty $LIB
+abc -liberty $LIB
+opt_clean
+tee -o yosys_out/stat.rpt stat -liberty $LIB
+write_verilog -noattr yosys_out/alu_top_netlist.v
+"#!/usr/bin/env bash
+LIB=$HOME/.volare_ol/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+cd $HOME/OpenLaneUser/designs/alu_gds
+mkdir -p yosys_out
+yosys -l yosys_out/synth.log -p "
+read_verilog src/alu_top.v src/alu.v
+synth -top alu_top -flatten
+dfflibmap -liberty $LIB
+abc -liberty $LIB
+opt_clean
+tee -o yosys_out/stat.rpt stat -liberty $LIB
+write_verilog -noattr yosys_out/alu_top_netlist.v
+"

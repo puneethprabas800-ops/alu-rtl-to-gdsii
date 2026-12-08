@@ -1,0 +1,71 @@
+
+7. Printing statistics.
+
+=== alu_top ===
+
+   Number of wires:                753
+   Number of wire bits:           1197
+   Number of public wires:          18
+   Number of public wire bits:     462
+   Number of ports:                  5
+   Number of port bits:            101
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                868
+     $scopeinfo                      1
+     sky130_fd_sc_hd__a2111oi_0      1
+     sky130_fd_sc_hd__a211o_1        3
+     sky130_fd_sc_hd__a211oi_1      13
+     sky130_fd_sc_hd__a21boi_0       3
+     sky130_fd_sc_hd__a21o_1         2
+     sky130_fd_sc_hd__a21oi_1       79
+     sky130_fd_sc_hd__a221o_1        1
+     sky130_fd_sc_hd__a221oi_1       5
+     sky130_fd_sc_hd__a22o_1         1
+     sky130_fd_sc_hd__a22oi_1        9
+     sky130_fd_sc_hd__a2bb2oi_1      1
+     sky130_fd_sc_hd__a311o_1        2
+     sky130_fd_sc_hd__a311oi_1       5
+     sky130_fd_sc_hd__a31oi_1        4
+     sky130_fd_sc_hd__a32oi_1        1
+     sky130_fd_sc_hd__and2_0         4
+     sky130_fd_sc_hd__and3_1         1
+     sky130_fd_sc_hd__clkinv_1      25
+     sky130_fd_sc_hd__dfxtp_1      100
+     sky130_fd_sc_hd__lpflow_inputiso1p_1      7
+     sky130_fd_sc_hd__lpflow_isobufsrc_1     20
+     sky130_fd_sc_hd__maj3_1         4
+     sky130_fd_sc_hd__mux2_1        11
+     sky130_fd_sc_hd__mux2i_1       51
+     sky130_fd_sc_hd__mux4_2         7
+     sky130_fd_sc_hd__nand2_1      125
+     sky130_fd_sc_hd__nand2b_1      12
+     sky130_fd_sc_hd__nand3_1       23
+     sky130_fd_sc_hd__nand4_1        2
+     sky130_fd_sc_hd__nor2_1       141
+     sky130_fd_sc_hd__nor2b_1        4
+     sky130_fd_sc_hd__nor3_1         6
+     sky130_fd_sc_hd__nor3b_1        9
+     sky130_fd_sc_hd__nor4_1         1
+     sky130_fd_sc_hd__o211ai_1       7
+     sky130_fd_sc_hd__o21a_1         6
+     sky130_fd_sc_hd__o21ai_0       55
+     sky130_fd_sc_hd__o21bai_1       1
+     sky130_fd_sc_hd__o221ai_1       4
+     sky130_fd_sc_hd__o22a_1         1
+     sky130_fd_sc_hd__o22ai_1       29
+     sky130_fd_sc_hd__o311a_1        2
+     sky130_fd_sc_hd__o311ai_0       4
+     sky130_fd_sc_hd__o31ai_1        6
+     sky130_fd_sc_hd__or3_1          5
+     sky130_fd_sc_hd__or4_1          1
+     sky130_fd_sc_hd__xnor2_1       22
+     sky130_fd_sc_hd__xor2_1        40
+     sky130_fd_sc_hd__xor3_1         1
+
+   Area for cell type $scopeinfo is unknown!
+
+   Chip area for module '\alu_top': 6571.302400
+     of which used for sequential elements: 2001.920000 (30.46%)
+
